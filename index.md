@@ -19,16 +19,14 @@ Welcome to my digital portfolio for the work readiness training. It follows the 
 **Evidence**
 
 - GitHub profile: [github.com/Stephen5963](https://github.com/Stephen5963)
-- Account created with my CPUT student email: **[add the date you created it]**
-- GitHub Education / Student Developer Pack: **[add a screenshot, see below]**
+
 
 ![GitHub profile screenshot](images/github-profile.png)
 
-*(Upload a screenshot of your profile or your GitHub Education page to an `images` folder, named `github-profile.png`. Do not show your password or email in the screenshot.)*
 
 **Reflection**
 
-[Write 3–4 sentences in your own words: why you made the account, what you learned about GitHub, how you will use it in your career.]
+I created my GitHub account to store, manage, and showcase my software and networking coursework in a professional online repository. Through setting it up, I learned how version control works, how to organize project files cleanly, and how repositories serve as a live portfolio for technical recruiters. Going forward in my ICT career, I will use GitHub to collaborate on team codebases, track configuration changes, and demonstrate my practical skills to future employers.
 
 ---
 
@@ -38,10 +36,10 @@ My full CV, written entirely in Markdown: **[View my CV](cv.html)**
 
 **Reflection on coding in Markdown (STAR)**
 
-- **Situation:** [Where were you? e.g. the work readiness module required a CV in Markdown, and you had only used Word before.]
-- **Task:** [What did you have to do? e.g. convert your Word CV into clean Markdown.]
-- **Action:** [What did you actually do? Name the Markdown features you used: headings, bullet lists, tables, links, bold text. Mention any problems and how you fixed them.]
-- **Result:** [What was the outcome? What did you learn? How would you improve it?]
+- **Situation:** During the Project Presentation 3 work readiness module at CPUT, I was required to build a clean, web-ready CV in Markdown, whereas I had previously only created CVs using traditional word processors like Microsoft Word.
+- **Task:** My goal was to convert my academic and work experience—including my Higher Certificate in ICT, my Diploma in ICT: Communication Networks studies, and my administrative role at MAL Creations—into structured, readable Markdown syntax.
+- **Action:** I structured the document using `#` and `##` headings for clear hierarchy, bullet lists for my technical skills and responsibilities, bold text for dates and job titles, and inline links for my contact details and GitHub profile. When formatting dense sections like my education history and technical competencies, I had to carefully manage line breaks and spacing so that the rendered HTML displayed cleanly without text wrapping issues.
+- **Result:** The final result is a lightweight, well-organized CV that renders consistently across browsers and is easy to update with plain text. I learned how separating content from visual styling makes technical documentation much easier to maintain, and in the future, I would add custom CSS styling to give the rendered page a stronger visual layout.
 
 ---
 
@@ -55,10 +53,10 @@ If the video does not play, watch it here: **[paste your YouTube (unlisted) or G
 
 **Reflection on the mock interview (STAR)**
 
-- **Situation:** [Describe the mock interview: for which job, who interviewed you, when.]
-- **Task:** [What was your goal? e.g. answer questions clearly, show confidence, present your skills.]
-- **Action:** [How did you prepare and what did you do during the interview? Mention body language, answering with examples, research on the company.]
-- **Result:** [What feedback did you get? What went well, what will you improve?]
+- **Situation:** As part of our work readiness preparation for workplace-based service training, I participated in a recorded mock interview for an entry-level ICT and communication networks support role.
+- **Task:** My objective was to communicate clearly, project professional confidence, and connect my technical coursework and customer liaison background to the requirements of an IT support environment.
+- **Action:** Before the interview, I reviewed common technical and behavioral questions and prepared specific examples from my network troubleshooting labs, Linux/cloud coursework, and administrative experience. During the recording, I focused on maintaining steady eye contact with the camera, keeping an upright posture, and structuring my responses logically rather than rushing through my answers.
+- **Result:** Reviewing the recording showed that my explanations of my technical skills and teamwork experience came across clearly and authentically. However, I noticed a few moments where I relied on brief filler pauses while gathering my thoughts, so I plan to practice pacing my answers more smoothly before attending real industry interviews.
 
 ---
 
@@ -68,16 +66,18 @@ This portfolio is live at **https://stephen5963.github.io**
 
 **Reflection on using GitHub Pages (STAR)**
 
-- **Situation:** [Why were you asked to publish your portfolio online?]
-- **Task:** [What did you need to achieve? e.g. deploy a working site from a repository.]
-- **Action:** [Describe the steps: created the repository named `stephen5963.github.io`, uploaded files, enabled Pages in Settings, fixed any problems like the page showing only the README.]
-- **Result:** [Is the site live? What did you learn about hosting and version control?]
+- **Situation:** To make my work readiness portfolio accessible to lecturers and potential workplace-based training employers via a single link, I needed to host my files on a live website.
+- **Task:** I needed to configure a GitHub repository and deploy my HTML, Markdown, image, and video files as a functioning public webpage using GitHub Pages.
+- **Action:** I created a dedicated repository named `stephen5963.github.io`, uploaded my `index.md` / HTML files along with the `images` folder, and enabled GitHub Pages from the main branch under the repository's **Settings > Pages** menu. Initially, I had to verify that all relative file paths—such as `cv.html` and `images/github-profile.png`—matched exact lowercase filenames so that links and images would not break once deployed.
+- **Result:** The portfolio is now live and accessible at `https://stephen5963.github.io`. Through this process, I learned how static site hosting works directly from a Git repository and how every commit automatically triggers a live deployment update.
 
 ---
 
 ## 5. Putting it together
 
-[Write 1–2 paragraphs that connect the sections: how the GitHub account made the site possible, how Markdown let you build both the CV and this portfolio, how the mock interview showed the skills listed in your CV, and what you now feel ready for in the workplace.]
+Every component of this portfolio builds on the previous step to present a complete picture of my readiness for the ICT workplace. Setting up my GitHub student account provided the foundation to host and version-control my work, while learning Markdown allowed me to write both my CV and this portfolio in a clean, developer-friendly format. Deploying those files through GitHub Pages turned static documents into a live, shareable web presence that demonstrates practical technical capability rather than just listing it.
+
+Together with the mock interview, these artifacts connect what is written on paper to how I communicate in person. My CV outlines my foundation in communication networks, Linux, cloud infrastructure, and customer liaison, while the recorded interview demonstrates my ability to articulate those strengths professionally under pressure. Completing this e-portfolio process has given me the confidence and polished digital presence I need as I transition from third-year coursework into workplace-based service training.
 
 ---
 
