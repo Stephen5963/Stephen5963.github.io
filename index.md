@@ -21,7 +21,7 @@ Welcome to my digital portfolio for the work readiness training. It follows the 
 - GitHub profile: [github.com/Stephen5963](https://github.com/Stephen5963)
 
 
-![GitHub profile screenshot](images/github-profile.png)
+
 
 
 **Reflection**
