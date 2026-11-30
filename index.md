@@ -49,7 +49,7 @@ My full CV, written entirely in Markdown: **[View my CV](cv.html)**
   Your browser does not support the video tag.
 </video>
 
-If the video does not play, watch it here: **[paste your YouTube (unlisted) or Google Drive link]**
+If the video does not play, watch it here: **[https://drive.google.com/file/d/12nNTTwYGh_fRsdHGD-YrKddNW1ZlFUrf/view?usp=sharing]**
 
 **Reflection on the mock interview (STAR)**
 
