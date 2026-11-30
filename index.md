@@ -81,4 +81,16 @@ Together with the mock interview, these artifacts connect what is written on pap
 
 ---
 
+## Supporting Documents
+
+| Document | File |
+|---|---|
+| Final Results (2026) | [View 2026 Final Results](2026%20FINAL%20RESULTS%20.jpeg) |
+| Matric Certificate | [View Matric Certificate (PDF)](Stephen's%20Matric%20Certificate.pdf) |
+| ID Copy | [View ID Copy (PDF)](ID%20COPY%20.pdf) |
+
+### 2026 Final Results Preview
+
+![2026 Final Results](2026%20FINAL%20RESULTS%20.jpeg)
+
 *Stephen Hendricks · [Student number] · CPUT · 2026*
